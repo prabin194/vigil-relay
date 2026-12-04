@@ -10,6 +10,16 @@ The wire contract matches Vigil's `ErrorIngestRequest`: a JSON object with a pre
 
 ## Installation
 
+Add the repository to your application's `composer.json`, then install:
+
+```json
+{
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/prabin194/vigil-relay.git" }
+    ]
+}
+```
+
 ```bash
 composer require prabin194/vigil-relay
 ```
